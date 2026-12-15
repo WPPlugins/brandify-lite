@@ -1,0 +1,1067 @@
+/**
+ * Brandify Dark Mode Styles
+ *
+ * @package Brandify
+ */
+
+/* Dark Mode Variables - OVERRIDE White Labeling */
+:root.brandify-dark-mode {
+    --bg-primary: #1e1e1e;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #3a3a3a;
+    --text-primary: #e4e4e4;
+    --text-secondary: #b0b0b0;
+    --border-color: #404040;
+    --link-color: #6ea8fe;
+    --link-hover: #9ec5fe;
+    
+    /* Override Brandify White Labeling variables */
+    --brandify-primary: #6ea8fe !important;
+    --brandify-primary-light: #9ec5fe !important;
+    --brandify-primary-dark: #5a8dd6 !important;
+    --brandify-primary-hover: #7ab3ff !important;
+}
+
+/* Apply Dark Mode */
+.brandify-dark-mode {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.brandify-dark-mode body:not(.brandify-elementor-iframe) {
+    background: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #wpcontent,
+.brandify-dark-mode #wpfooter {
+    background: var(--bg-primary) !important;
+}
+
+.brandify-dark-mode #wpbody-content {
+    background: var(--bg-primary) !important;
+}
+
+/* Admin Menu - FORCE GREY THEME (Override ALL colors including White Labeling) */
+.brandify-dark-mode #adminmenu,
+.brandify-dark-mode #adminmenu .wp-submenu,
+.brandify-dark-mode #adminmenuback,
+.brandify-dark-mode #adminmenuwrap,
+.brandify-dark-mode .folded #adminmenuback,
+.brandify-dark-mode .folded #adminmenuwrap,
+.brandify-dark-mode #adminmenu li.menu-top,
+.brandify-dark-mode #adminmenu .wp-menu-separator {
+    background-color: #2c2c2c !important;
+    background-image: none !important;
+    background: #2c2c2c !important;
+}
+
+/* Remove all custom primary colors from admin menu */
+.brandify-dark-mode #adminmenu *,
+.brandify-dark-mode #adminmenu a,
+.brandify-dark-mode #adminmenu div.wp-menu-name,
+.brandify-dark-mode #adminmenu div.wp-menu-image:before,
+.brandify-dark-mode #adminmenu .wp-menu-name {
+    color: #cccccc !important;
+    background-color: transparent !important;
+}
+
+/* Current/Active Menu Items - Darker Grey */
+.brandify-dark-mode #adminmenu li.current,
+.brandify-dark-mode #adminmenu li.current a,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu a.wp-has-current-submenu,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu .wp-submenu,
+.brandify-dark-mode #adminmenu .wp-menu-arrow,
+.brandify-dark-mode #adminmenu .wp-menu-arrow div,
+.brandify-dark-mode #adminmenu li.current > a.menu-top,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu > a.menu-top {
+    background-color: #1e1e1e !important;
+    background: #1e1e1e !important;
+    color: #ffffff !important;
+}
+
+.brandify-dark-mode #adminmenu li.current div.wp-menu-image:before,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu div.wp-menu-image:before,
+.brandify-dark-mode #adminmenu li.current .wp-menu-name,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu .wp-menu-name {
+    color: #ffffff !important;
+}
+
+/* Hover States - White Text */
+.brandify-dark-mode #adminmenu li:hover > a,
+.brandify-dark-mode #adminmenu li.menu-top:hover,
+.brandify-dark-mode #adminmenu li.opensub > a.menu-top,
+.brandify-dark-mode #adminmenu li > a.menu-top:focus,
+.brandify-dark-mode #adminmenu a:hover,
+.brandify-dark-mode #adminmenu .wp-submenu a:hover,
+.brandify-dark-mode #adminmenu li:hover div.wp-menu-image:before,
+.brandify-dark-mode #adminmenu li:hover .wp-menu-name {
+    color: #ffffff !important;
+    background-color: #3c3c3c !important;
+    background: #3c3c3c !important;
+}
+
+/* Submenu specific styles */
+.brandify-dark-mode #adminmenu .wp-has-current-submenu .wp-submenu,
+.brandify-dark-mode #adminmenu .wp-submenu,
+.brandify-dark-mode.folded #adminmenu .wp-has-current-submenu .wp-submenu {
+    background-color: #1e1e1e !important;
+    background: #1e1e1e !important;
+}
+
+.brandify-dark-mode #adminmenu .wp-submenu a {
+    color: #b4b9be !important;
+    background-color: transparent !important;
+}
+
+.brandify-dark-mode #adminmenu .wp-submenu li.current a,
+.brandify-dark-mode #adminmenu li.wp-has-current-submenu .wp-submenu li.current a {
+    color: #ffffff !important;
+    font-weight: 600;
+    background-color: transparent !important;
+}
+
+/* Collapse button */
+.brandify-dark-mode #collapse-button,
+.brandify-dark-mode #collapse-menu {
+    background-color: #2c2c2c !important;
+    background: #2c2c2c !important;
+    color: #b4b9be !important;
+}
+
+.brandify-dark-mode #collapse-button:hover,
+.brandify-dark-mode #collapse-menu:hover {
+    color: #ffffff !important;
+}
+
+/* Menu separator */
+.brandify-dark-mode #adminmenu li.wp-menu-separator {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: transparent !important;
+    height: 5px !important;
+}
+
+/* Admin Bar */
+.brandify-dark-mode #wpadminbar {
+    background: var(--bg-secondary) !important;
+}
+
+.brandify-dark-mode #wpadminbar .ab-item,
+.brandify-dark-mode #wpadminbar a.ab-item,
+.brandify-dark-mode #wpadminbar > #wp-toolbar span.ab-label,
+.brandify-dark-mode #wpadminbar > #wp-toolbar span.noticon {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #wpadminbar .ab-submenu {
+    background: var(--bg-tertiary) !important;
+}
+
+/* Panels and Boxes */
+.brandify-dark-mode .wrap,
+.brandify-dark-mode .postbox,
+.brandify-dark-mode .metabox-holder,
+.brandify-dark-mode .stuffbox {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .postbox-header,
+.brandify-dark-mode .hndle {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Brandify Plugin Settings Pages - Dark Backgrounds */
+.brandify-dark-mode .brandify-settings-wrap,
+.brandify-dark-mode .brandify-tab-content,
+.brandify-dark-mode .brandify-field-group {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .brandify-settings-header {
+    background: var(--bg-tertiary) !important;
+    color: #ffffff !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-settings-header h1,
+.brandify-dark-mode .brandify-settings-header p {
+    color: #ffffff !important;
+}
+
+/* Tabs - Dark Grey Active Text */
+.brandify-dark-mode .brandify-tabs {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-tab-button {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode .brandify-tab-button:hover {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .brandify-tab-button.active {
+    color: #3c3c3c !important;  /* DARK GREY text for active tab */
+    border-bottom-color: #2271b1 !important;
+    background: #ffffff !important;  /* WHITE background so dark text is visible */
+}
+
+/* Brandify Labels and Descriptions - Light Text */
+.brandify-dark-mode .brandify-field-label,
+.brandify-dark-mode .brandify-field-description,
+.brandify-dark-mode label {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .brandify-field-description,
+.brandify-dark-mode .brandify-field-description small {
+    color: var(--text-secondary) !important;
+}
+
+/* WordPress Core Form Labels - White Text */
+.brandify-dark-mode .form-table th,
+.brandify-dark-mode .form-wrap label,
+.brandify-dark-mode .form-table label {
+    color: #ffffff !important;
+}
+
+.brandify-dark-mode .form-table th .description,
+.brandify-dark-mode .form-wrap .description {
+    color: var(--text-secondary) !important;
+}
+
+/* Brandify Gradient Builder */
+.brandify-dark-mode .brandify-gradient-builder {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-gradient-preview {
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-gradient-controls {
+    background: var(--bg-secondary) !important;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.brandify-dark-mode .brandify-gradient-controls label {
+    color: var(--text-primary) !important;
+}
+
+/* Background Type Options - Dark Grey Active Text */
+.brandify-dark-mode .brandify-background-options {
+    background: var(--bg-tertiary) !important;
+}
+
+.brandify-dark-mode .brandify-background-option {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-background-option:hover {
+    background: var(--bg-secondary) !important;
+    border-color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .brandify-background-option.active {
+    background: #ffffff !important;  /* WHITE background */
+    color: #333333 !important;        /* DARK GREY text */
+    border-color: #2271b1 !important;
+}
+
+/* Brandify Menu Editor */
+.brandify-dark-mode .brandify-menu-list,
+.brandify-dark-mode .brandify-menu-item,
+.brandify-dark-mode .brandify-submenu-list,
+.brandify-dark-mode .brandify-submenu-item,
+.brandify-dark-mode .brandify-lite-menu-list,
+.brandify-dark-mode .brandify-lite-menu-item,
+.brandify-dark-mode .brandify-lite-submenu-list,
+.brandify-dark-mode .brandify-lite-submenu-item {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-menu-item:hover,
+.brandify-dark-mode .brandify-submenu-item:hover,
+.brandify-dark-mode .brandify-lite-menu-item:hover,
+.brandify-dark-mode .brandify-lite-submenu-item:hover {
+    background: var(--bg-secondary) !important;
+}
+
+.brandify-dark-mode .brandify-menu-title,
+.brandify-dark-mode .brandify-submenu-title,
+.brandify-dark-mode .brandify-lite-menu-title,
+.brandify-dark-mode .brandify-lite-submenu-title {
+    color: #ffffff !important;
+}
+
+.brandify-dark-mode .brandify-role-selector,
+.brandify-dark-mode .brandify-submenu-role-selector,
+.brandify-dark-mode .brandify-lite-role-selector,
+.brandify-dark-mode .brandify-lite-submenu-role-selector {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-lite-menu-list {
+    background: var(--bg-secondary) !important;
+}
+
+.brandify-dark-mode .brandify-lite-info-box-lightblue,
+.brandify-dark-mode .brandify-lite-info-box-grey,
+.brandify-dark-mode .brandify-lite-info-box-green {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-lite-menu-item-actions .button,
+.brandify-dark-mode .brandify-lite-submenu-item-actions .button {
+    background: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .brandify-lite-menu-item.ui-sortable-placeholder,
+.brandify-dark-mode .brandify-lite-submenu-placeholder {
+    background: rgba(34, 113, 177, 0.2) !important;
+    border-color: var(--link-color) !important;
+}
+
+/* Brandify Info Boxes */
+.brandify-dark-mode .brandify-field-group[style*="background: #e7f5fe"],
+.brandify-dark-mode .brandify-field-group[style*="background: #d5f4e6"],
+.brandify-dark-mode .brandify-field-group[style*="background: #f0f6fc"] {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .brandify-field-group h3,
+.brandify-dark-mode .brandify-field-group h4 {
+    color: var(--link-color) !important;
+}
+
+/* Info Box Classes - Dark Mode */
+.brandify-dark-mode .brandify-info-box-blue,
+.brandify-dark-mode .brandify-info-box-lightblue {
+    background: var(--bg-tertiary) !important;
+    border-left-color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .brandify-info-box-green {
+    background: rgba(0, 163, 42, 0.1) !important;
+    border-left-color: #46b450 !important;
+}
+
+.brandify-dark-mode .brandify-info-box-yellow {
+    background: rgba(255, 193, 7, 0.1) !important;
+    border-left-color: #f0b849 !important;
+}
+
+.brandify-dark-mode .brandify-info-box-grey,
+.brandify-dark-mode .brandify-settings-box,
+.brandify-dark-mode .brandify-font-preview {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .brandify-logo-preview-light {
+    background: var(--bg-tertiary) !important;
+}
+
+.brandify-dark-mode .brandify-logo-preview-dark {
+    background: var(--bg-secondary) !important;
+}
+
+/* Form Elements (Exclude Color Pickers) */
+.brandify-dark-mode input[type="text"]:not(.wp-color-picker),
+.brandify-dark-mode input[type="email"],
+.brandify-dark-mode input[type="url"],
+.brandify-dark-mode input[type="password"],
+.brandify-dark-mode input[type="search"],
+.brandify-dark-mode input[type="number"],
+.brandify-dark-mode input[type="time"],
+.brandify-dark-mode textarea,
+.brandify-dark-mode select:not([class*="wp-color"]),
+.brandify-dark-mode .brandify-field-input:not(.wp-color-picker) {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode input[type="text"]:not(.wp-color-picker):focus,
+.brandify-dark-mode input[type="email"]:focus,
+.brandify-dark-mode input[type="url"]:focus,
+.brandify-dark-mode input[type="password"]:focus,
+.brandify-dark-mode input[type="search"]:focus,
+.brandify-dark-mode input[type="number"]:focus,
+.brandify-dark-mode input[type="time"]:focus,
+.brandify-dark-mode textarea:focus,
+.brandify-dark-mode select:not([class*="wp-color"]):focus,
+.brandify-dark-mode .brandify-field-input:not(.wp-color-picker):focus {
+    background: var(--bg-primary) !important;
+    border-color: var(--link-color) !important;
+}
+
+/* Brandify Color Pickers - WHITE Input Fields for Visibility */
+.brandify-dark-mode .wp-picker-container input[type="text"],
+.brandify-dark-mode .wp-picker-container input[type="text"].wp-color-picker,
+.brandify-dark-mode .wp-picker-input-wrap input[type="text"],
+.brandify-dark-mode input[type="text"].wp-color-picker {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #8c8f94 !important;
+}
+
+/* Color Preview Swatch - Show actual selected color! */
+.brandify-dark-mode .wp-picker-container .wp-color-result,
+.brandify-dark-mode .wp-color-result {
+    /* DO NOT set background - let inline style show the actual color! */
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3) !important;
+}
+
+.brandify-dark-mode .wp-color-result:after {
+    color: rgba(255, 255, 255, 0.8) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Color Picker - Keep Original Colors Visible */
+.brandify-dark-mode .iris-picker,
+.brandify-dark-mode .iris-picker .iris-square,
+.brandify-dark-mode .iris-picker .iris-slider,
+.brandify-dark-mode .iris-picker .iris-square-inner,
+.brandify-dark-mode .iris-picker .iris-palette {
+    background: initial !important;
+    filter: none !important;
+}
+
+.brandify-dark-mode .iris-picker {
+    border-color: var(--border-color) !important;
+    background: #ffffff !important;
+}
+
+.brandify-dark-mode .iris-picker-inner {
+    background: #ffffff !important;
+}
+
+/* Tables */
+.brandify-dark-mode .wp-list-table,
+.brandify-dark-mode .widefat {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Plugin List - Active Plugins */
+.brandify-dark-mode .plugins .active td,
+.brandify-dark-mode .plugins .active th {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Plugin Information Modal */
+.brandify-dark-mode #plugin-information-content {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #plugin-information-tabs {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #plugin-information-tabs a,
+.brandify-dark-mode #plugin-information-tabs a.current {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #plugin-information-tabs a.current {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #plugin-information-footer {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #plugin-information .fyi {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #plugin-information .fyi h3,
+.brandify-dark-mode #plugin-information .fyi p,
+.brandify-dark-mode #plugin-information .fyi ul,
+.brandify-dark-mode #plugin-information .fyi li,
+.brandify-dark-mode #plugin-information .fyi strong {
+    color: var(--text-primary) !important;
+}
+
+/* Cards */
+.brandify-dark-mode .card {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Site Health & Privacy Settings */
+.brandify-dark-mode .health-check-header,
+.brandify-dark-mode .privacy-settings-header {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .health-check-accordion-trigger,
+.brandify-dark-mode .privacy-settings-accordion-trigger {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .health-check-accordion-trigger .badge,
+.brandify-dark-mode .privacy-settings-accordion-trigger .badge {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .health-check-accordion-panel,
+.brandify-dark-mode .privacy-settings-accordion-panel {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Notification Dialog */
+.brandify-dark-mode .notification-dialog {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Template Editor Sidebar */
+.brandify-dark-mode #templateside > ul {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Plugin Filter & Cards */
+.brandify-dark-mode .wp-filter {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .plugin-card {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .wp-filter .plugin-card {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .plugin-card h3,
+.brandify-dark-mode .plugin-card p,
+.brandify-dark-mode .plugin-card .name,
+.brandify-dark-mode .plugin-card .vers,
+.brandify-dark-mode .plugin-card .desc {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .plugin-card-bottom {
+    background: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+/* WordPress Pointers */
+.brandify-dark-mode .wp-pointer-content {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .wp-list-table thead th,
+.brandify-dark-mode .widefat thead th {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .wp-list-table tr,
+.brandify-dark-mode .widefat tr {
+    background: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .wp-list-table tr:hover,
+.brandify-dark-mode .widefat tr:hover {
+    background: var(--bg-tertiary) !important;
+}
+
+.brandify-dark-mode .striped > tbody > :nth-child(odd),
+.brandify-dark-mode ul.striped > :nth-child(odd) {
+    background: var(--bg-tertiary) !important;
+}
+
+/* Table cell content - White text */
+.brandify-dark-mode .widefat td,
+.brandify-dark-mode .widefat td p,
+.brandify-dark-mode .widefat td ol,
+.brandify-dark-mode .widefat td ul,
+.brandify-dark-mode .widefat td li,
+.brandify-dark-mode td.column-title strong,
+.brandify-dark-mode td.plugin-title strong,
+.brandify-dark-mode .widefat tfoot td,
+.brandify-dark-mode .widefat th,
+.brandify-dark-mode .widefat thead td {
+    color: #ffffff !important;
+}
+
+/* Links - Override White Labeling */
+.brandify-dark-mode a,
+.brandify-dark-mode .wrap a,
+.brandify-dark-mode #wpbody-content a {
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode a:hover,
+.brandify-dark-mode .wrap a:hover,
+.brandify-dark-mode #wpbody-content a:hover {
+    color: var(--link-hover) !important;
+}
+
+/* Focus states - Override White Labeling */
+.brandify-dark-mode input:focus,
+.brandify-dark-mode textarea:focus,
+.brandify-dark-mode select:focus {
+    border-color: var(--link-color) !important;
+    box-shadow: 0 0 0 1px var(--link-color) !important;
+}
+
+/* Checkboxes - Override White Labeling */
+.brandify-dark-mode input[type='checkbox']:checked::before,
+.brandify-dark-mode input[type='radio']:checked::before {
+    background-color: var(--link-color) !important;
+}
+
+/* Notices — plugins often ship dark-on-dark; force readable text */
+.brandify-dark-mode .notice,
+.brandify-dark-mode div.updated,
+.brandify-dark-mode div.error,
+.brandify-dark-mode .update-nag,
+.brandify-dark-mode #message,
+.brandify-dark-mode .notice-success,
+.brandify-dark-mode .notice-info,
+.brandify-dark-mode .notice-warning,
+.brandify-dark-mode .notice-error {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .notice p,
+.brandify-dark-mode .notice li,
+.brandify-dark-mode .notice label,
+.brandify-dark-mode div.updated p,
+.brandify-dark-mode div.error p,
+.brandify-dark-mode .update-nag p,
+.brandify-dark-mode #message p,
+.brandify-dark-mode .settings-error p {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .notice a,
+.brandify-dark-mode div.updated a,
+.brandify-dark-mode div.error a,
+.brandify-dark-mode .update-nag a,
+.brandify-dark-mode #message a {
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .notice a:hover,
+.brandify-dark-mode div.updated a:hover,
+.brandify-dark-mode div.error a:hover {
+    color: var(--link-hover) !important;
+}
+
+.brandify-dark-mode .notice-success,
+.brandify-dark-mode div.updated {
+    border-left-color: #00a32a !important;
+}
+
+.brandify-dark-mode .notice-warning,
+.brandify-dark-mode .update-nag {
+    border-left-color: #dba617 !important;
+}
+
+.brandify-dark-mode .notice-error,
+.brandify-dark-mode div.error {
+    border-left-color: #d63638 !important;
+}
+
+/* Buttons - Override White Labeling (EXCLUDE color pickers) */
+.brandify-dark-mode .button:not(.wp-color-result),
+.brandify-dark-mode .button-secondary:not(.wp-color-result) {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .button:not(.wp-color-result):hover,
+.brandify-dark-mode .button-secondary:not(.wp-color-result):hover {
+    background: var(--bg-primary) !important;
+}
+
+/* Add New Buttons */
+.brandify-dark-mode .wrap .add-new-h2,
+.brandify-dark-mode .wrap .add-new-h2:active,
+.brandify-dark-mode .wrap .page-title-action,
+.brandify-dark-mode .wrap .page-title-action:active,
+.brandify-dark-mode .css-56x4r2 {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .wrap .add-new-h2:hover,
+.brandify-dark-mode .wrap .page-title-action:hover {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Primary Buttons - OVERRIDE White Labeling theme colors */
+.brandify-dark-mode .wp-core-ui .button-primary,
+.brandify-dark-mode .wp-core-ui .button-primary.button,
+.brandify-dark-mode .wp-core-ui .button-primary.focus,
+.brandify-dark-mode .wp-core-ui .button-primary.hover,
+.brandify-dark-mode a.button-primary,
+.brandify-dark-mode button.button-primary,
+.brandify-dark-mode input.button-primary,
+.brandify-dark-mode .button-primary {
+    background: #2271b1 !important;
+    background-color: #2271b1 !important;
+    border-color: #2271b1 !important;
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+.brandify-dark-mode .wp-core-ui .button-primary:hover,
+.brandify-dark-mode .wp-core-ui .button-primary:focus,
+.brandify-dark-mode .wp-core-ui .button-primary:active,
+.brandify-dark-mode .wp-core-ui .button-primary.button:hover,
+.brandify-dark-mode .wp-core-ui .button-primary.button:focus,
+.brandify-dark-mode a.button-primary:hover,
+.brandify-dark-mode a.button-primary:focus,
+.brandify-dark-mode button.button-primary:hover,
+.brandify-dark-mode button.button-primary:focus,
+.brandify-dark-mode input.button-primary:hover,
+.brandify-dark-mode input.button-primary:focus,
+.brandify-dark-mode .button-primary:hover,
+.brandify-dark-mode .button-primary:focus {
+    background: #135e96 !important;
+    background-color: #135e96 !important;
+    border-color: #135e96 !important;
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+/* Code/Pre */
+.brandify-dark-mode code,
+.brandify-dark-mode pre {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Dashboard Widgets */
+.brandify-dark-mode #dashboard-widgets .postbox {
+    background: var(--bg-secondary) !important;
+}
+
+/* Core welcome panel (white column strip below header) */
+.brandify-dark-mode .welcome-panel .welcome-panel-column-container {
+    background: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .welcome-panel .welcome-panel-column-content,
+.brandify-dark-mode .welcome-panel .welcome-panel-column-content h3,
+.brandify-dark-mode .welcome-panel .welcome-panel-column-content p {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .welcome-panel .welcome-panel-column-content a {
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .welcome-panel .welcome-panel-column-content a:hover,
+.brandify-dark-mode .welcome-panel .welcome-panel-column-content a:focus {
+    color: var(--link-hover, var(--link-color)) !important;
+}
+
+/* Elementor / third-party dashboard promos (.e-notice) */
+.brandify-dark-mode #wpbody-content > .e-notice,
+.brandify-dark-mode #dashboard-widgets .e-notice,
+.brandify-dark-mode .e-notice.e-notice--extended {
+    --e-notice-bg: var(--bg-secondary);
+    --e-notice-border-color: var(--border-color);
+    --e-notice-dismiss-color: var(--text-secondary);
+    background: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+    box-shadow: none !important;
+}
+
+.brandify-dark-mode .e-notice .e-notice__title,
+.brandify-dark-mode .e-notice .e-notice__content,
+.brandify-dark-mode .e-notice p {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .e-notice .e-notice__dismiss,
+.brandify-dark-mode .e-notice .e-notice-dismiss {
+    color: var(--text-secondary) !important;
+}
+
+/* Elementor conversion banner (dashboard / admin promos) */
+.brandify-dark-mode .e-conversion-banner__paper,
+.brandify-dark-mode #e-conversion-banner .e-conversion-banner__paper {
+    background-color: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: none !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .e-conversion-banner__title {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .e-conversion-banner__text {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode .e-conversion-banner__dismiss.notice-dismiss::before {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode .e-conversion-banner__dismiss:hover::before,
+.brandify-dark-mode .e-conversion-banner__dismiss:focus::before {
+    color: var(--text-primary) !important;
+}
+
+/* Dashboard Activity widget (published posts + comments) */
+.brandify-dark-mode #dashboard_activity .subsubsub {
+    border-top-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #dashboard_activity .subsubsub a .count,
+.brandify-dark-mode #dashboard_activity .subsubsub a.current .count {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode #future-posts li,
+.brandify-dark-mode #published-posts li {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode #future-posts li:nth-child(odd),
+.brandify-dark-mode #published-posts li:nth-child(odd) {
+    background-color: var(--bg-tertiary) !important;
+}
+
+.brandify-dark-mode #future-posts li a,
+.brandify-dark-mode #published-posts li a {
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .activity-block {
+    border-bottom-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .activity-block .subsubsub li {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode #activity-widget #the-comment-list .comment-item {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #activity-widget #the-comment-list .comment-item:first-child {
+    border-top-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #activity-widget #the-comment-list .comment-item p,
+.brandify-dark-mode #activity-widget #the-comment-list .comment-meta,
+.brandify-dark-mode #latest-comments #the-comment-list .comment-meta {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode #activity-widget #the-comment-list .comment-meta a,
+.brandify-dark-mode #latest-comments #the-comment-list a {
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode #activity-widget #the-comment-list .unapproved {
+    background-color: rgba(219, 166, 23, 0.15) !important;
+}
+
+.brandify-dark-mode #dashboard_activity .no-activity p {
+    color: var(--text-secondary) !important;
+}
+
+/* Elementor Overview dashboard widget */
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__header {
+    box-shadow: none !important;
+    border-bottom: 1px solid var(--border-color) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-widget .e-divider_bottom,
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-widget .e-divider_top {
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__versions,
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__recently-edited li,
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-widget .dashicons {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__feed,
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__post-link {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready {
+    border-bottom-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready-card {
+    background: var(--bg-tertiary) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready-title,
+.brandify-dark-mode #dashboard-widgets .e-dashboard-widget h3.e-overview__agent-ready-title {
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready-text,
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready-status .e-overview__agent-ready-text {
+    color: var(--text-secondary) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready-meta {
+    color: var(--text-muted, var(--text-secondary)) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__agent-ready-actions .button {
+    background: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__footer ul li {
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode #e-dashboard-overview .e-dashboard-overview .e-overview__footer a {
+    color: var(--link-color) !important;
+}
+
+/* Community Events Widget */
+.brandify-dark-mode .community-events ul {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .community-events ul li {
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .community-events ul li a {
+    color: var(--link-color) !important;
+}
+
+.brandify-dark-mode .community-events ul li a:hover {
+    color: var(--link-hover) !important;
+}
+
+.brandify-dark-mode .community-events .event-date {
+    color: var(--text-secondary) !important;
+}
+
+/* Media Modal */
+.brandify-dark-mode .media-modal,
+.brandify-dark-mode .media-frame {
+    background: var(--bg-primary) !important;
+}
+
+.brandify-dark-mode .attachments-browser .media-toolbar {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+}
+
+.brandify-dark-mode .media-modal-content,
+.brandify-dark-mode .media-frame-content {
+    background: var(--bg-secondary) !important;
+}
+
+/* Headings - Brighter for better visibility */
+.brandify-dark-mode h1,
+.brandify-dark-mode h2,
+.brandify-dark-mode h3,
+.brandify-dark-mode h4,
+.brandify-dark-mode h5,
+.brandify-dark-mode h6,
+.brandify-dark-mode .wrap h1,
+.brandify-dark-mode .wrap h2,
+.brandify-dark-mode #wpbody-content h1,
+.brandify-dark-mode #wpbody-content h2,
+.brandify-dark-mode .wp-heading-inline {
+    color: #ffffff !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation */
+.brandify-dark-mode .nav-tab-wrapper,
+.brandify-dark-mode .nav-tab {
+    background: var(--bg-tertiary) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brandify-dark-mode .nav-tab-active {
+    background: var(--bg-secondary) !important;
+}
+
+/* Screen meta */
+.brandify-dark-mode #screen-meta,
+.brandify-dark-mode #contextual-help-back {
+    background: var(--bg-tertiary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Toggle Animation */
+.brandify-dark-mode * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+

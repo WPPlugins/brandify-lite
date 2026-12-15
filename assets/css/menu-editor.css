@@ -1,0 +1,392 @@
+﻿/* Menu editor — ported from Brandify v1 admin styles */
+.brandify-lite-menu-editor {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.brandify-lite-menu-list {
+    list-style: none;
+    margin: 10px 0 0 0;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-height: 200px;
+}
+
+.brandify-lite-menu-item {
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: #f6f7f7;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: default;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 12px;
+    row-gap: 10px;
+    align-items: center;
+    transition: all 0.2s ease;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.brandify-lite-menu-item:hover {
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-color: #2271b1;
+}
+
+.brandify-lite-menu-item-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+}
+
+.brandify-lite-menu-handle {
+    cursor: move;
+    color: #8c8f94;
+}
+
+.brandify-lite-menu-handle:hover {
+    color: #2271b1;
+}
+
+.brandify-lite-menu-icon {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+.brandify-lite-menu-icon--img {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+.brandify-lite-menu-item-info .dashicons.brandify-lite-menu-icon::before {
+    width: 20px;
+    height: 20px;
+    font-size: 20px;
+}
+
+.brandify-lite-menu-title {
+    font-weight: 500;
+    color: #1d2327;
+}
+
+.brandify-lite-menu-item-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: flex-end;
+    align-self: center;
+    position: static;
+    grid-column: 2;
+    grid-row: 1;
+    max-width: 100%;
+}
+
+.brandify-lite-menu-item-actions .button {
+    padding: 4px 8px;
+    font-size: 12px;
+    height: auto;
+    line-height: 1.4;
+}
+
+.brandify-lite-menu-item.ui-sortable-helper {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    background: #fff;
+    opacity: 0.9;
+}
+
+.brandify-lite-menu-item.ui-sortable-placeholder {
+    background: #e5f5fa;
+    border: 2px dashed #2271b1;
+    visibility: visible !important;
+}
+
+.brandify-lite-menu-item.hidden {
+    opacity: 0.6;
+    background: #f9f9f9;
+}
+
+.brandify-lite-menu-item.hidden .brandify-lite-menu-title {
+    text-decoration: line-through;
+    color: #8c8f94;
+}
+
+/* Submenu Toggle */
+.brandify-lite-submenu-toggle {
+    cursor: pointer;
+    color: #2271b1;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+.brandify-lite-submenu-toggle:hover {
+    color: #135e96;
+}
+
+.brandify-lite-submenu-count {
+    font-size: 11px;
+    color: #8c8f94;
+    margin-left: 5px;
+}
+
+/* Submenu List */
+.brandify-lite-submenu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 40px;
+    background: #fff;
+    border-left: 2px solid #e0e0e0;
+    display: none; /* Start collapsed */
+    width: 100%;
+    grid-column: 1 / -1;
+    box-sizing: border-box;
+}
+
+.brandify-lite-submenu-list.visible {
+    display: block; /* Show when expanded */
+}
+
+.brandify-lite-submenu-item {
+    padding: 8px 10px;
+    display: block;
+    font-size: 13px;
+    color: #50575e;
+    border-bottom: 1px solid #f6f7f7;
+    background: #fafafa;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.brandify-lite-submenu-item:hover {
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.brandify-lite-submenu-item:last-child {
+    border-bottom: none;
+}
+
+.brandify-lite-submenu-item-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brandify-lite-submenu-item .dashicons {
+    font-size: 14px;
+    color: #8c8f94;
+}
+
+.brandify-lite-submenu-handle {
+    cursor: move;
+    color: #8c8f94;
+    font-size: 14px;
+}
+
+.brandify-lite-submenu-handle:hover {
+    color: #2271b1;
+}
+
+.brandify-lite-submenu-title {
+    flex: 1;
+    font-size: 13px;
+}
+
+.brandify-lite-submenu-item-actions {
+    margin-top: 8px;
+    display: flex;
+    gap: 4px;
+}
+
+.brandify-lite-submenu-item.hidden {
+    opacity: 0.6;
+    background: #f4f4f4;
+}
+
+.brandify-lite-submenu-item.hidden .brandify-lite-submenu-title {
+    text-decoration: line-through;
+    color: #8c8f94;
+}
+
+.brandify-lite-submenu-item.ui-sortable-helper {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    background: #fff;
+}
+
+.brandify-lite-submenu-placeholder {
+    background: #e5f5fa !important;
+    border: 2px dashed #2271b1 !important;
+    visibility: visible !important;
+    height: 40px;
+}
+
+/* Has Submenu Indicator */
+.brandify-lite-menu-item.has-submenu {
+    border-left: 3px solid #2271b1;
+}
+
+/* Role Selector */
+.brandify-lite-role-selector {
+    grid-column: 1 / -1;
+    margin-top: 0 !important;
+    padding: 15px !important;
+    background: #f0f6fc !important;
+    border: 1px solid #c3e0f5;
+    border-radius: 4px !important;
+}
+
+.brandify-lite-role-checkboxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.brandify-lite-role-checkboxes label {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 5px 10px;
+    background: #fff;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.brandify-lite-role-checkboxes label:hover {
+    background: #e5f2ff;
+}
+
+.brandify-lite-role-checkboxes input[type="checkbox"] {
+
+.brandify-lite-modal {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 100100;
+}
+
+.brandify-lite-modal-overlay {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.brandify-lite-modal-content {
+	position: relative;
+	max-width: 640px;
+	margin: 5vh auto;
+	background: #fff;
+	border-radius: 4px;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+	max-height: 85vh;
+	overflow: auto;
+}
+
+.brandify-lite-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px 16px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.brandify-lite-modal-close {
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+.brandify-lite-modal-body {
+	padding: 16px;
+}
+
+.brandify-lite-icon-search-wrapper {
+	margin-bottom: 12px;
+}
+
+.brandify-lite-icon-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+	gap: 8px;
+}
+
+.brandify-lite-icon-option {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #f6f7f7;
+	cursor: pointer;
+}
+
+.brandify-lite-icon-option.selected,
+.brandify-lite-icon-option:hover {
+	border-color: #2271b1;
+	background: #fff;
+}
+
+.brandify-lite-info-box-lightblue {
+	background: #f0f6fc;
+	border-left: 4px solid #2271b1;
+	padding: 15px;
+	margin-bottom: 15px;
+}
+
+.brandify-lite-info-box-grey {
+	background: #f0f0f1;
+	border-radius: 4px;
+	padding: 15px;
+}
+
+.brandify-lite-info-box-green {
+	background: #d5f4e6;
+	border-left: 4px solid #00a32a;
+	padding: 12px;
+}
+
+.brandify-lite-menu-editor-note {
+	margin: 10px 0 0;
+}
+
+body.brandify-lite-modal-open {
+	overflow: hidden;
+}
+
+@media (max-width: 960px) {
+	.brandify-lite-menu-item {
+		grid-template-columns: 1fr;
+	}
+
+	.brandify-lite-menu-item-actions {
+		grid-column: 1;
+		grid-row: 2;
+		justify-content: flex-start;
+	}
+}
+
+@media (max-width: 782px) {
+	.brandify-lite-menu-editor {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,54 @@
+.brandify-lite-wrap .brandify-lite-status {
+	margin-top: 1rem;
+	list-style: disc;
+	padding-left: 1.5rem;
+}
+
+.brandify-lite-wrap .wp-picker-container {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.brandify-lite-wrap .wp-color-picker {
+	width: 6.5rem;
+}
+
+.brandify-lite-wrap .brandify-lite-google-font-control {
+	max-width: 32rem;
+}
+
+.brandify-lite-wrap .brandify-lite-google-font-select {
+	font-size: 15px;
+	line-height: 1.5;
+	min-width: min( 100%, 22rem );
+	max-width: 28rem;
+	height: auto;
+	padding: 6px 8px;
+}
+
+.brandify-lite-wrap .brandify-lite-google-font-field {
+	margin: 0.5rem 0 0;
+}
+
+.brandify-lite-tools-panels {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+	gap: 1.25rem;
+	margin: 1.5rem 0;
+}
+
+.brandify-lite-tools-panel {
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 1rem 1.25rem;
+	background: #fff;
+}
+
+.brandify-lite-tools-panel h2 {
+	margin-top: 0;
+	font-size: 1.1em;
+}
+
+.brandify-lite-tools-panel form {
+	margin-top: 0.75rem;
+}
